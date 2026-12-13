@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Priyabrata Biswal</title>
+<meta name="description" content="Priyabrata Biswal, AI and data engineer and B.Tech CSE (AI & ML) student in Bhubaneswar. Projects in GraphRAG, voice AI, computer vision and analytics.">
+<meta name="theme-color" content="#e9edf6">
+<link rel="icon" href="/*ICON*/">
+<meta property="og:type" content="website"><meta property="og:title" content="Priyabrata Biswal"><meta property="og:description" content="I build AI systems that show their evidence."><meta property="og:image" content="/*SITE*/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>/*FONTS*/
+/*CSS*/</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="#top">Priyabrata Biswal</a>
+ <nav aria-label="Sections"><a href="#work">Projects</a><a href="#research">Research</a><a href="#journey">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+ <button class="btn sm" type="button" data-resume aria-label="Download résumé"><span class="long">Download&nbsp;</span>résumé</button>
+</div></header>
+<a class="skip" href="#work">Skip to projects</a>
+<main id="top">
+<div class="wrap hero">
+ <div>
+  <h1><span>Priyabrata</span><span>Biswal</span></h1>
+  <p class="claim">I build AI systems that show their evidence.</p>
+  <p class="who">AI and data engineer, and a B.Tech Computer Science (AI and ML) student at Centurion University, Bhubaneswar.</p>
+  <div class="cta"><a class="btn solid" href="#work">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+  <p class="open"><i></i><span>Open to AI engineer, data science, Gen AI, forward-deployed engineer and analyst roles and internships.</span></p>
+ </div>
+ <div class="orbit"><canvas id="graph" aria-label="Rotating 3D graph of my areas of work"></canvas><div id="tags"></div><p class="hint">Drag to turn it. Tap a label to explore.</p></div>
+</div>
+<div class="figures" aria-label="Key numbers">
+ <div><b>68.7%</b><span>GraphRAG Recall@K, against 8.5% for keyword search</span></div>
+ <div><b>277</b><span>tests passing in VisionX</span></div>
+ <div><b>29</b><span>models re-tested after finding target leakage</span></div>
+ <div><b>9.75</b><span>CGPA out of 10</span></div>
+</div>
+
+<section id="work"><div class="wrap">
+ <h2>Projects</h2>
+ <p class="lead">Each one says what problem it solves, how it was measured, and how finished it really is.</p>
+ <div id="filters" role="group" aria-label="Filter projects by field"></div>
+ <div class="explorer">
+  <div id="plist" role="group" aria-label="Choose a project"></div>
+  <div class="viewer"><canvas id="stagec" aria-label="3D model illustrating the selected project"></canvas><small>Drag to turn</small></div>
+  <article class="detail" aria-live="polite">
+   <div class="meta"><span id="pstatus"></span><span id="pfield"></span></div>
+   <h3 id="pname"></h3>
+   <div><h4>Problem</h4><p id="pproblem"></p></div>
+   <div><h4>What I built</h4><p id="pbuild"></p></div>
+   <dl id="pproof"></dl>
+   <ul id="pstack"></ul>
+   <div class="actions"><button type="button" class="btn solid" id="pcase">Read the case study</button><a class="btn" id="prepo" target="_blank" rel="noopener">Code on GitHub</a></div>
+   <p id="pnorepo" hidden>Built during my internship. No public repository.</p>
+  </article>
+ </div>
+ <div id="bench">
+  <div><h3>Does graph retrieval actually help?</h3><p class="lead">The flagship, measured against two common baselines over MITRE ATT&amp;CK.</p>
+   <div class="seg" role="group" aria-label="Task set"><button type="button" data-b="all">All tasks</button><button type="button" data-b="hop">3-hop only</button></div></div>
+  <div><div class="row"><span>GraphRAG</span><div class="track"><i></i></div><output></output></div>
+   <div class="row"><span>BM25 keyword</span><div class="track"><i></i></div><output></output></div>
+   <div class="row"><span>Dense RAG</span><div class="track"><i></i></div><output></output></div>
+   <p id="bnote" class="lead"></p></div>
+ </div>
+</div></section>
+
+<section id="research"><div class="wrap labgrid">
+ <div>
+  <h2>The 99% that wasn’t</h2>
+  <p class="lead">A model for grading OCD severity reported about 99% accuracy. My part of the work showed the number came from target leakage: the answer was hiding in the inputs.</p>
+  <div class="paper"><b>An Explainable AI-Based Clinical Decision Support Framework for Y-BOCS-Based OCD Severity Classification</b>Co-author. IEEE conference paper, accepted. AISIGHSD, CUTM Bhubaneswar. Five explainability methods also gave contradictory feature rankings.</div>
+ </div>
+ <div id="lab">
+  <div class="plot" aria-hidden="true"><div class="base"><span>Majority-class baseline, 60.89%</span></div><div id="dots"></div></div>
+  <div class="axis"><span>Each ball is one of 29 models</span><span>Positions are illustrative</span></div>
+  <button type="button" class="btn" id="leak" aria-pressed="false">Remove the leaked feature</button>
+  <p id="verdict" aria-live="polite">With the leak in place, accuracy looks close to perfect: about 99%.</p>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>How I work</h2>
+ <div class="principles">
+  <div><h3>Show the reasoning</h3><p>Every score, flag and answer should arrive with the evidence behind it.</p></div>
+  <div><h3>Say what’s real</h3><p>Production-grade, prototype or pre-alpha: every project states its maturity plainly.</p></div>
+  <div><h3>Test before you trust</h3><p>Evaluation reports get published even when the numbers are unflattering.</p></div>
+  <div><h3>Build for where people are</h3><p>Voice in Odia, Hindi and Hinglish, not only English.</p></div>
+ </div>
+</div></section>
+
+<section id="journey"><div class="wrap about">
+ <div class="portrait"><img src="/*PHOTO*/" alt="Priyabrata Biswal" width="960" height="960"></div>
+ <div>
+  <h2>About me</h2>
+  <p class="lead">I like turning vague ideas and messy data into things that run. I’m curious, detail-obsessed and research-minded, and I’d rather report an honest number than an impressive one. I speak English, Hindi and Odia.</p>
+  <ul class="line">
+   <li><time>2024 – 2028</time><div><h3>B.Tech, Computer Science and Engineering (AI and ML)</h3><p>Centurion University of Technology and Management, Bhubaneswar. CGPA 9.75 / 10.</p></div></li>
+   <li><time>Current</time><div><h3>Freelance AI, ML and data engineer</h3><p>Biswal Intelligence Consulting (Udyam registered). Voice agents, RAG assistants, ML models and dashboards.</p></div></li>
+   <li><time>8 weeks</time><div><h3>AI/ML intern, LaunchED Global</h3><p>Built the Intelligent Excuse Generator, a text tool that adapts content and tone to the situation and recipient.</p></div></li>
+   <li><time>Leadership</time><div><h3>Teams and community</h3><p>Lead university project and hackathon teams. IEEE Computer Society member and conference volunteer.</p></div></li>
+   <li><time>Certificates</time><div><ul class="certs"><li>Oracle Cloud Infrastructure 2025 Generative AI Professional</li><li>Oracle AI Foundations</li><li>Anthropic (Claude) courses</li><li>GeeksforGeeks: Java, DSA</li><li>University courses: AWS cloud, Blockchain</li></ul></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+ <h2>Toolkit</h2>
+ <p class="lead">Pick a tool to see where I’ve used it. A blue edge means it appears in a project above.</p>
+ <div class="skillwrap"><div id="skillgrid"></div><aside id="used" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2>Have a hard problem and real data?</h2>
+ <p>I’d like to hear about roles, internships and research collaborations. Based in Odisha, comfortable working remotely.</p>
+ <div class="cta"><button type="button" class="btn solid" data-mail>Email me</button><button type="button" class="btn" id="copy">Copy email</button><button type="button" class="btn" data-resume>Download résumé</button></div>
+ <form id="form" novalidate>
+  <h3>Send me a message</h3>
+  <div class="two"><label>Your name<input name="name" autocomplete="name" required></label><label>Your email<input name="email" type="email" autocomplete="email" required></label></div>
+  <label>What is this about?<select name="topic"><option>A job role</option><option>An internship</option><option>Research collaboration</option><option>A project</option><option>Something else</option></select></label>
+  <label>Message<textarea name="message" rows="5" required minlength="10"></textarea></label>
+  <input name="_honey" tabindex="-1" autocomplete="off" class="honey" aria-hidden="true">
+  <button type="submit" class="btn solid" id="send">Send message</button>
+  <p id="fstatus" role="status"></p>
+  <div id="fallback" hidden><button type="button" class="btn sm" id="fmail">Open in my email app</button><button type="button" class="btn sm" id="fcopy">Copy my message</button></div>
+ </form>
+ <div class="social"><a href="https://www.linkedin.com/in/priyabrata-biswal-a58998341" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/biswal-prem-5677" target="_blank" rel="noopener">GitHub</a><a href="https://x.com/PRIYABRATA29016" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/biswal_prem_5677" target="_blank" rel="noopener">Instagram</a></div>
+</div></section>
+</main>
+<footer>© 2026 Priyabrata Biswal, Bhubaneswar, Odisha</footer>
+<dialog id="case" aria-labelledby="ctitle"><div class="sheet">
+ <button type="button" class="btn sm close" id="cclose">Close</button>
+ <p class="meta" id="cmeta"></p><h2 id="ctitle"></h2>
+ <p class="lead" id="cproblem"></p><p id="cbuild"></p>
+ <h3>How it works</h3><ol id="cflow"></ol>
+ <h3>Results</h3><ul id="cresults"></ul><p id="cextra"></p>
+ <h3>Limits</h3><ul id="climits"></ul>
+ <div class="actions" id="clinks"></div>
+ <div class="pager"><button type="button" class="btn sm" id="cprev">Previous project</button><button type="button" class="btn sm" id="cnext">Next project</button></div>
+</div></dialog>
+<div id="toast" role="status"></div>
+
+<div id="resume">
+ <h1>Priyabrata Biswal</h1>
+ <p>AI and data engineer. Bhubaneswar, Odisha.<br><span id="rmail"></span><br>github.com/biswal-prem-5677 · linkedin.com/in/priyabrata-biswal-a58998341</p>
+ <h2>Education</h2><p><b>B.Tech CSE (AI and ML)</b>, Centurion University of Technology and Management, 2024–2028. CGPA 9.75/10.</p>
+ <h2>Experience</h2><ul><li><b>Freelance AI/ML and data engineer</b>, Biswal Intelligence Consulting (Udyam registered): voice agents, RAG assistants, ML models, dashboards.</li><li><b>AI/ML intern</b>, LaunchED Global, 8 weeks: built a context-aware text-generation tool.</li></ul>
+ <h2>Selected projects</h2><ul><li><b>Secure GraphRAG Intelligence</b>: 68.7% Recall@K on 140 held-out tasks (BM25 8.5%), refusal F1 0.93, P95 262.6 ms.</li><li><b>VaniVoice AI</b>: multi-tenant voice agent in 5 languages.</li><li><b>Insurance Claim Intelligence</b>: XGBoost (ROC-AUC 0.76) and a 2,608-node claim graph.</li><li><b>VisionX</b> (pre-production prototype): edge-first vision platform, 277 tests passing.</li><li><b>Offline Vision RAG</b>: own 2.04M-parameter CNN, FAISS search, fully offline.</li></ul>
+ <h2>Research</h2><p>Co-author, accepted IEEE conference paper on explainable AI for OCD severity classification. Showed that a reported ~99% accuracy came from target leakage.</p>
+ <h2>Skills</h2><p>Python, SQL, TypeScript, Java · scikit-learn, XGBoost, PyTorch, OpenCV, YOLO · GraphRAG, RAG, LangChain, FAISS · FastAPI, Node.js, PostgreSQL, Neo4j, Redis, Docker, AWS · Excel, Power BI, Tableau</p>
+ <h2>Certifications and leadership</h2><p>Oracle Cloud Infrastructure 2025 Generative AI Professional; Oracle AI Foundations. Project and hackathon team lead; IEEE Computer Society member. Languages: English, Hindi, Odia.</p>
+</div>
+<noscript><p style="padding:20px;text-align:center">Turn on JavaScript to see the project explorer. My code is at github.com/biswal-prem-5677.</p></noscript>
+<script>window.RESUME="/*RESUME*/"</script>
+<script>/*JS*/</script>
+</body>
+</html>
