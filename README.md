@@ -16,6 +16,8 @@ FormSubmit emails you. Until then the form offers visitors their email app inste
 | --- | --- |
 | Projects | `source/src/data.js` |
 | Case studies | `source/src/cases.js` |
+| "Ask my work" matching | `source/src/ask.js` (answers quote the page; weak matches are refused) |
+| Live demos | `source/src/lab.js` (all on made-up sample data) |
 | Text and résumé | `source/src/index.html` |
 | Look | `source/src/style.css` |
 
