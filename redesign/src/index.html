@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Priyabrata Biswal</title>
+<meta name="description" content="Priyabrata Biswal, AI and data engineer and B.Tech CSE (AI & ML) student in Bhubaneswar. Projects in GraphRAG, voice AI, computer vision and analytics.">
+<meta name="theme-color" content="#480409">
+<link rel="icon" href="/*ICON*/">
+<meta property="og:type" content="website"><meta property="og:title" content="Priyabrata Biswal"><meta property="og:description" content="I build AI systems that show their evidence."><meta property="og:image" content="/*SITE*/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>/*FONTS*/
+/*CSS*/</style>
+</head>
+<body>
+<a class="skip" href="#letter">Skip to the contents</a>
+<header id="head">
+ <a class="name" href="#top">Priyabrata Biswal</a>
+ <p class="at" id="at" aria-hidden="true">Cover</p>
+ <nav aria-label="Issue"><button type="button" data-contents aria-haspopup="dialog">Contents</button><button type="button" data-resume>Résumé</button></nav>
+</header>
+<main>
+<!--COVER-->
+
+<section id="letter" data-t="paper" data-label="Letter">
+ <div class="wrap letter">
+  <div class="note">
+   <p class="kicker">Editor’s letter</p>
+   <blockquote class="pull">Anyone can build a demo that looks right. I care about the part after that: whether it can show where an answer came from, what it scored against a baseline, and when it should say it does not know.</blockquote>
+   <div class="body">
+    <p>I study computer science (AI and ML) at Centurion University in Bhubaneswar, and I work as a freelance AI and data engineer. This issue has eleven of my projects.</p>
+    <p>The cover story is a retrieval system that answers security questions from a graph, and refuses when it finds no evidence. Inside there is also a voice assistant that speaks Odia, an exam proctor whose scores come with reasons, and a fraud model that reads the relationships between claims. Each comes with its code and its numbers. Where something does not work yet, the page says so.</p>
+    <p>At the back you can ask my work a question and get a quote or “No comment”, run five small demos in your browser, and write to me. I am looking for AI, Gen AI, data science and analyst roles and internships.</p>
+   </div>
+   <p class="sign">Priyabrata Biswal<span>Bhubaneswar</span></p>
+  </div>
+  <nav class="toc" id="issue" aria-label="In this issue">
+   <h2>In this issue</h2>
+   <ul>
+    <li><a href="#story"><b>The graph that refuses to guess</b><span>Cover story. 68.7% recall on 140 held-out tasks, where keyword search managed 8.5%.</span></a></li>
+    <li><a href="#features"><b>Ten more projects</b><span>A voice assistant that speaks Odia, an exam proctor, a fraud model, two vision systems and five more.</span></a></li>
+    <li><a href="#investigation"><b>The 99% that wasn’t</b><span>Investigation. A model scored too well. Here is why.</span></a></li>
+    <li><a href="#interview"><b>Ask him anything</b><span>Interview. Answers come with sources, or “No comment”.</span></a></li>
+    <li><a href="#puzzles"><b>Run it yourself</b><span>Five working demos.</span></a></li>
+    <li><a href="#profile"><b>Curious, exact, and hard to fool</b><span>Profile, with where he has studied and worked.</span></a></li>
+    <li><a href="#toolkit"><b>The toolkit</b><span>Every tool, and the projects it was used in.</span></a></li>
+    <li><a href="#letters"><b>Write in</b><span>Letters. Roles, internships, research and projects.</span></a></li>
+   </ul>
+  </nav>
+ </div>
+</section>
+
+<section id="story" data-t="oxblood" data-label="Cover story">
+ <div class="wrap">
+  <div class="dept"><h2>Cover story</h2><p>{{graphrag.field}}, {{graphrag.status}}</p></div>
+  <div class="story">
+   <div class="lede">
+    <h3 class="hl">The graph that refuses to guess</h3>
+    <p class="dek">{{graphrag.problem}}</p>
+    <p>{{graphrag.build}}</p>
+   </div>
+   <div class="art"><div class="obj o-graphrag" aria-hidden="true"></div></div>
+   <figure class="chart reveal" id="recall">
+    <figcaption>Recall@K on 140 held-out tasks. Higher is better.</figcaption>
+    <div class="grp"><h4>All tasks</h4>
+     <ul>
+      <li class="win"><span>Graph retrieval</span><i style="--w:68.7"></i><b>68.7%</b></li>
+      <li><span>Keyword search (BM25)</span><i style="--w:8.5"></i><b>8.5%</b></li>
+      <li><span>Dense vectors</span><i style="--w:2.3"></i><b>2.3%</b></li>
+     </ul>
+    </div>
+    <div class="grp"><h4>Three-hop questions</h4>
+     <ul>
+      <li class="win"><span>Graph retrieval</span><i style="--w:60.8"></i><b>60.8%</b></li>
+      <li><span>Keyword search (BM25)</span><i style="--w:0"></i><b>0%</b></li>
+      <li><span>Dense vectors</span><i style="--w:0"></i><b>0%</b></li>
+     </ul>
+    </div>
+   </figure>
+   <div class="side">
+    <dl class="figs">
+     <div><dt>{{graphrag.p1v}}</dt><dd>{{graphrag.p1l}}</dd></div>
+     <div><dt>{{graphrag.p2v}}</dt><dd>{{graphrag.p2l}}</dd></div>
+    </dl>
+    <p class="method">{{graphrag.extra}}</p>
+   </div>
+  </div>
+  <div class="how">
+   <h3>How an answer is made</h3>
+   <ol>
+    <li>{{graphrag.flow0}}</li><li>{{graphrag.flow1}}</li><li>{{graphrag.flow2}}</li><li>{{graphrag.flow3}}</li><li>{{graphrag.flow4}}</li>
+   </ol>
+  </div>
+  <p class="fine"><b>Fine print</b> {{graphrag.limit}}</p>
+  <div class="acts"><button type="button" class="btn solid" data-case="graphrag">Read the case study</button>{{graphrag.code}}</div>
+ </div>
+</section>
+
+<section id="features" aria-labelledby="features-t">
+ <article class="feature" data-t="butter" data-id="vani">
+  <div class="wrap">
+   <div class="dept"><h2 id="features-t">Features</h2><p>Ten more projects, each with its code and its numbers</p></div>
+   <div class="grid">
+    <div class="art"><div class="obj o-vani" aria-hidden="true"></div></div>
+    <div class="txt">
+     <p class="kicker">{{vani.field}}<span class="tag">{{vani.status}}</span></p>
+     <h3 class="hl">A voice assistant that speaks Odia</h3>
+     <p class="dek">{{vani.problem}}</p>
+     <p>{{vani.build}}</p>
+     <p class="langs">Speaks Odia, Hindi, Hinglish, Bengali and English.</p>
+     <dl class="figs"><div><dt>{{vani.p0v}}</dt><dd>{{vani.p0l}}</dd></div><div><dt>{{vani.p1v}}</dt><dd>{{vani.p1l}}</dd></div></dl>
+     <p class="fine"><b>Fine print</b> {{vani.limit}}</p>
+     <div class="acts"><button type="button" class="btn solid" data-case="vani">Read the case study</button>{{vani.code}}</div>
+    </div>
+   </div>
+  </div>
+ </article>
+
+ <article class="feature flip" data-t="cherry" data-id="proctor">
+  <div class="wrap grid">
+   <div class="art"><div class="obj o-proctor" aria-hidden="true"></div></div>
+   <div class="txt">
+    <p class="kicker">{{proctor.field}}<span class="tag">{{proctor.status}}</span></p>
+    <h3 class="hl">Proctoring you can appeal</h3>
+    <p class="dek">{{proctor.problem}}</p>
+    <p>{{proctor.build}}</p>
+    <dl class="figs"><div><dt>{{proctor.p0v}}</dt><dd>{{proctor.p0l}}</dd></div><div><dt>{{proctor.p1v}}</dt><dd>{{proctor.p1l}}</dd></div></dl>
+    <p class="fine"><b>Fine print</b> {{proctor.limit}}</p>
+    <div class="acts"><button type="button" class="btn solid" data-case="proctor">Read the case study</button>{{proctor.code}}</div>
+   </div>
+  </div>
+ </article>
+
+ <article class="feature" data-t="paper" data-id="claims">
+  <div class="wrap grid">
+   <div class="art"><div class="obj o-claims" aria-hidden="true"></div></div>
+   <div class="txt">
+    <p class="kicker">{{claims.field}}<span class="tag">{{claims.status}}</span></p>
+    <h3 class="hl">Fraud hides between the claims</h3>
+    <p class="dek">{{claims.problem}}</p>
+    <p>{{claims.build}}</p>
+    <figure class="chart bands reveal">
+     <figcaption>Share of claims that were fraud, by the model’s risk band. The dashed line is the base rate.</figcaption>
+     <ul>
+      <li><span>Low band</span><i style="--w:11"></i><b>11%</b></li>
+      <li class="win"><span>High band</span><i style="--w:60"></i><b>60%</b></li>
+     </ul>
+     <p class="base" style="--w:25"><span>Base rate 25%</span></p>
+    </figure>
+    <dl class="figs"><div><dt>{{claims.p0v}}</dt><dd>{{claims.p0l}}</dd></div><div><dt>{{claims.p1v}}</dt><dd>{{claims.p1l}}</dd></div><div><dt>{{claims.p2v}}</dt><dd>{{claims.p2l}}</dd></div></dl>
+    <p class="fine"><b>Fine print</b> {{claims.limit}}</p>
+    <div class="acts"><button type="button" class="btn solid" data-case="claims">Read the case study</button>{{claims.demolink}}{{claims.code}}</div>
+   </div>
+  </div>
+ </article>
+
+ <div class="band" data-t="ink">
+  <div class="wrap two">
+   <article class="panel" data-t="cherry" data-id="site">
+    <div class="obj o-site" aria-hidden="true"></div>
+    <p class="kicker">{{site.field}}<span class="tag">{{site.status}}</span></p>
+    <h3 class="hl">Seeing what a site manager cannot</h3>
+    <p class="dek">{{site.problem}}</p>
+    <p>{{site.build}}</p>
+    <dl class="figs"><div><dt>{{site.p0v}}</dt><dd>{{site.p0l}}</dd></div></dl>
+    <p class="fine"><b>Fine print</b> {{site.limit}}</p>
+    <div class="acts"><button type="button" class="btn solid" data-case="site">Read the case study</button>{{site.code}}</div>
+   </article>
+   <article class="panel" data-t="butter" data-id="visionx">
+    <div class="obj o-visionx" aria-hidden="true"></div>
+    <p class="kicker">{{visionx.field}}<span class="tag">{{visionx.status}}</span></p>
+    <h3 class="hl">Detect, decide, and ask permission first</h3>
+    <p class="dek">{{visionx.problem}}</p>
+    <p>{{visionx.build}}</p>
+    <dl class="figs"><div><dt>{{visionx.p0v}}</dt><dd>{{visionx.p0l}}</dd></div></dl>
+    <p class="fine"><b>Fine print</b> {{visionx.limit}}</p>
+    <div class="acts"><button type="button" class="btn solid" data-case="visionx">Read the case study</button>{{visionx.code}}</div>
+   </article>
+  </div>
+ </div>
+
+ <div class="brief" id="brief" data-t="paper">
+  <div class="wrap">
+   <div class="dept"><h2>In brief</h2><p>Five more, shorter</p></div>
+   <div class="items">
+    <article class="item" data-id="vidcraft">
+     <div class="obj o-vidcraft" aria-hidden="true"></div>
+     <p class="kicker">{{vidcraft.field}}<span class="tag">{{vidcraft.status}}</span></p>
+     <h3>One episode, one pipeline</h3>
+     <p>{{vidcraft.build}}</p>
+     <dl class="fig"><dt>{{vidcraft.p0v}}</dt><dd>{{vidcraft.p0l}}</dd></dl>
+     <p class="acts"><button type="button" class="tl" data-case="vidcraft">Read the case study</button>{{vidcraft.code}}</p>
+    </article>
+    <article class="item" data-id="neuro">
+     <div class="obj o-neuro" aria-hidden="true"></div>
+     <p class="kicker">{{neuro.field}}<span class="tag">{{neuro.status}}</span></p>
+     <h3>Same résumé, same score, every time</h3>
+     <p>{{neuro.build}}</p>
+     <dl class="fig"><dt>{{neuro.p0v}}</dt><dd>{{neuro.p0l}}</dd></dl>
+     <p class="acts"><button type="button" class="tl" data-case="neuro">Read the case study</button>{{neuro.code}}</p>
+    </article>
+    <article class="item" data-id="vrag">
+     <div class="obj o-vrag" aria-hidden="true"></div>
+     <p class="kicker">{{vrag.field}}<span class="tag">{{vrag.status}}</span></p>
+     <h3>Image search with the internet switched off</h3>
+     <p>{{vrag.build}}</p>
+     <dl class="fig"><dt>{{vrag.p0v}}</dt><dd>{{vrag.p0l}}</dd></dl>
+     <p class="acts"><button type="button" class="tl" data-case="vrag">Read the case study</button>{{vrag.code}}</p>
+    </article>
+    <article class="item wide" data-id="tiger">
+     <div class="obj o-tiger" aria-hidden="true"></div>
+     <div>
+      <p class="kicker">{{tiger.field}}<span class="tag">{{tiger.status}}</span></p>
+      <h3>Tracing every figure to its paper</h3>
+      <p>{{tiger.build}}</p>
+      <dl class="fig"><dt>{{tiger.p0v}}</dt><dd>{{tiger.p0l}}</dd></dl>
+      <p class="acts"><button type="button" class="tl" data-case="tiger">Read the case study</button>{{tiger.code}}</p>
+     </div>
+    </article>
+    <article class="item wide" data-id="anomaly">
+     <div class="obj o-anomaly" aria-hidden="true"></div>
+     <div>
+      <p class="kicker">{{anomaly.field}}<span class="tag">{{anomaly.status}}</span></p>
+      <h3>Finding the frame that doesn’t belong</h3>
+      <p>{{anomaly.build}}</p>
+      <dl class="fig"><dt>{{anomaly.p0v}}</dt><dd>{{anomaly.p0l}}</dd></dl>
+      <p class="acts"><button type="button" class="tl" data-case="anomaly">Read the case study</button>{{anomaly.code}}</p>
+     </div>
+    </article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="investigation" data-t="ink" data-label="Investigation">
+ <div class="wrap">
+  <div class="dept"><h2>Investigation</h2><p>Accepted IEEE conference paper, co-author</p></div>
+  <div class="inv">
+   <div class="num" aria-hidden="true"><span class="a">99%</span><span class="b">60.89%</span></div>
+   <div class="txt">
+    <h3 class="hl">The 99% that wasn’t</h3>
+    <p class="dek">A model grading OCD severity reported about 99% accuracy. My part of the work showed the answer was leaking into the inputs.</p>
+    <p id="verdict" class="verdict" aria-live="polite"></p>
+    <button type="button" class="btn solid" id="leak" aria-pressed="false">Remove the leak</button>
+   </div>
+  </div>
+  <figure class="bars" id="bars" data-leak="on" role="img" aria-label="29 bars, one for each model. With the leak, every model scores about 99%. With it removed, every model falls below the 60.89% majority-class line.">
+   <div class="plot"><!--BARS--><p class="line" aria-hidden="true"><span>60.89% majority class</span></p></div>
+   <figcaption>29 columns, 29 models. The dashed line is the 60.89% majority-class baseline. Heights are illustrative.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section id="interview" data-t="paper" data-label="Interview">
+ <div class="wrap interview">
+  <div class="head">
+   <div class="dept"><h2>Interview</h2><p>Questions by the reader</p></div>
+   <h3 class="hl">Ask him anything</h3>
+   <p class="dek">Answers are quoted from this page, with their source. If there is no evidence, the answer is “No comment.” No language model writes the reply.</p>
+  </div>
+  <div class="booth">
+   <form id="askform" role="search"><label for="q" class="sr">Your question</label><input id="q" placeholder="Have you used Neo4j?" autocomplete="off" maxlength="160"><button type="submit" class="btn solid">Ask</button></form>
+   <div class="chips" id="suggest"></div>
+   <div id="answer" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section id="puzzles" data-t="butter" data-label="Run it yourself">
+ <div class="wrap">
+  <div class="dept"><h2>Puzzles</h2><p>Five working demos</p></div>
+  <h3 class="hl">Run it yourself</h3>
+  <p class="dek">Five small versions of ideas from my work. Each computes here in your browser, on made-up sample data.</p>
+  <div id="tabs" role="tablist" aria-label="Demos"></div>
+  <div id="demo" role="tabpanel"></div>
+ </div>
+</section>
+
+<section id="profile" data-t="cherry" data-label="Profile">
+ <div class="wrap profile">
+  <figure><img src="/*IMG3*/" alt="Priyabrata Biswal in a black jacket against a dark wall" width="960" height="960" decoding="async"><figcaption>Priyabrata Biswal</figcaption></figure>
+  <div class="txt">
+   <div class="dept"><h2>Profile</h2><p>Bhubaneswar, Odisha</p></div>
+   <h3 class="hl">Curious, exact, and hard to fool</h3>
+   <p class="dek">I like turning vague ideas and messy data into things that run. I would rather report an honest number than an impressive one.</p>
+   <ul class="facts">
+    <li><span class="when">2024 to 2028</span><b>B.Tech, Computer Science (AI and ML)</b><span>Centurion University, Bhubaneswar. CGPA 9.75 / 10</span></li>
+    <li><span class="when">Current</span><b>Freelance AI, ML and data engineer</b><span>Biswal Intelligence Consulting, Udyam registered</span></li>
+    <li><span class="when">8 weeks</span><b>AI/ML intern, LaunchED Global</b><span>Built a context-aware text generation tool</span></li>
+    <li><span class="when">Leading</span><b>Project and hackathon teams</b><span>IEEE Computer Society member and conference volunteer</span></li>
+    <li><span class="when">Certified</span><b>Oracle Generative AI Professional</b><span>Also Oracle AI Foundations, Anthropic courses, GeeksforGeeks</span></li>
+    <li><span class="when">Speaks</span><b>English, Hindi, Odia</b><span>Builds voice agents in Bengali and Hinglish too</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="toolkit" data-t="paper" data-label="Toolkit">
+ <div class="wrap">
+  <div class="dept"><h2>Toolkit</h2><p>Tap a tool to see where it was used</p></div>
+  <h3 class="hl">The toolkit</h3>
+  <div id="skillgrid"></div>
+  <p id="used" aria-live="polite"></p>
+ </div>
+</section>
+
+<section id="letters" data-t="oxblood" data-label="Letters">
+ <div class="wrap letters">
+  <div class="intro">
+   <div class="dept"><h2>Letters</h2><p>Write in</p></div>
+   <aside class="classified">
+    <h3>Wanted: hard problems</h3>
+    <p>Open to AI, Gen AI, data science and analyst roles and internships. Also glad to talk about research collaboration and projects.</p>
+   </aside>
+   <div class="acts"><button type="button" class="btn solid" data-mail>Email me</button><button type="button" class="btn" id="copy">Copy email</button><button type="button" class="btn" data-resume>Download résumé</button></div>
+   <p class="social"><a href="https://www.linkedin.com/in/priyabrata-biswal-a58998341" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/biswal-prem-5677" target="_blank" rel="noopener">GitHub</a><a href="https://x.com/PRIYABRATA29016" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/biswal_prem_5677" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+  <form id="form" novalidate>
+   <h3>Send me a message</h3>
+   <div class="two"><label>Your name<input name="name" autocomplete="name" required></label><label>Your email<input name="email" type="email" autocomplete="email" required></label></div>
+   <label>What is this about?<select name="topic"><option>A job role</option><option>An internship</option><option>Research collaboration</option><option>A project</option><option>Something else</option></select></label>
+   <label>Message<textarea name="message" rows="5" required minlength="10"></textarea></label>
+   <input name="_honey" tabindex="-1" autocomplete="off" class="honey" aria-hidden="true">
+   <button type="submit" class="btn solid" id="send">Send message</button>
+   <p id="fstatus" role="status"></p>
+   <div id="fallback" hidden><button type="button" class="btn sm" id="fmail">Open in my email app</button><button type="button" class="btn sm" id="fcopy">Copy my message</button></div>
+  </form>
+ </div>
+ <footer class="wrap"><p>© 2026 Priyabrata Biswal. Bhubaneswar, Odisha.</p><a href="#top">Back to the cover</a></footer>
+</section>
+</main>
+
+<dialog id="toc" data-t="oxblood" aria-labelledby="toc-t"><div class="sheet">
+ <button type="button" class="btn sm close" data-close>Close</button>
+ <h2 id="toc-t">In this issue</h2>
+ <nav id="toc-nav" aria-label="Contents"></nav>
+</div></dialog>
+
+<dialog id="case" data-t="paper" aria-labelledby="ctitle"><div class="sheet">
+ <button type="button" class="btn sm close" id="cclose">Close</button>
+ <div class="obj" id="cobj" aria-hidden="true"></div>
+ <p class="meta" id="cmeta"></p><h2 id="ctitle"></h2>
+ <p class="lead" id="cproblem"></p><p id="cbuild"></p>
+ <h3>How it works</h3><ol id="cflow"></ol>
+ <h3>Results</h3><ul id="cresults"></ul><p id="cextra"></p>
+ <h3>Limits</h3><ul id="climits"></ul>
+ <div class="actions" id="clinks"></div>
+ <div class="pager"><button type="button" class="btn sm" id="cprev">Previous project</button><button type="button" class="btn sm" id="cnext">Next project</button></div>
+</div></dialog>
+<div id="toast" role="status"></div>
+
+<div id="resume">
+ <h1>Priyabrata Biswal</h1>
+ <p>AI and data engineer. Bhubaneswar, Odisha.<br><span id="rmail"></span><br>github.com/biswal-prem-5677 · linkedin.com/in/priyabrata-biswal-a58998341</p>
+ <h2>Education</h2><p><b>B.Tech CSE (AI and ML)</b>, Centurion University of Technology and Management, 2024–2028. CGPA 9.75/10.</p>
+ <h2>Experience</h2><ul><li><b>Freelance AI/ML and data engineer</b>, Biswal Intelligence Consulting (Udyam registered): voice agents, RAG assistants, ML models, dashboards.</li><li><b>AI/ML intern</b>, LaunchED Global, 8 weeks: built a context-aware text-generation tool.</li></ul>
+ <h2>Selected projects</h2><ul><li><b>Secure GraphRAG Intelligence</b>: 68.7% Recall@K on 140 held-out tasks (BM25 8.5%), refusal F1 0.93, P95 262.6 ms.</li><li><b>VaniVoice AI</b>: multi-tenant voice agent in 5 languages.</li><li><b>Insurance Claim Intelligence</b>: XGBoost (ROC-AUC 0.76) and a 2,608-node claim graph.</li><li><b>VisionX</b> (pre-production prototype): edge-first vision platform, 277 tests passing.</li><li><b>Offline Vision RAG</b>: own 2.04M-parameter CNN, FAISS search, fully offline.</li></ul>
+ <h2>Research</h2><p>Co-author, accepted IEEE conference paper on explainable AI for OCD severity classification. Showed that a reported ~99% accuracy came from target leakage.</p>
+ <h2>Skills</h2><p>Python, SQL, TypeScript, Java · scikit-learn, XGBoost, PyTorch, OpenCV, YOLO · GraphRAG, RAG, LangChain, FAISS · FastAPI, Node.js, PostgreSQL, Neo4j, Redis, Docker, AWS · Excel, Power BI, Tableau</p>
+ <h2>Certifications and leadership</h2><p>Oracle Cloud Infrastructure 2025 Generative AI Professional; Oracle AI Foundations. Project and hackathon team lead; IEEE Computer Society member. Languages: English, Hindi, Odia.</p>
+</div>
+<noscript><p style="padding:20px;text-align:center">Turn on JavaScript for the interview, the demos and the case studies. My code is at github.com/biswal-prem-5677.</p></noscript>
+<script>window.RESUME="/*RESUME*/"</script>
+<script>/*JS*/</script>
+</body>
+</html>
